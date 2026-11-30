@@ -1,3 +1,5 @@
 premier ligne de mon projet
 deuxiéme ligne : ajout des fonctionnalités de base
 troisiéme ligne : conclution de fichier
+Ligne erronée 1
+Ligne erronée 2
